@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Saro 👋
 
-<!--
-**saronikraz/saronikraz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product manager and founder. I build in healthcare, AI, 
+fintech, and energy. 15 years in tech and engineering, 12 of them in product @ Carbon Health, 
+Collectly, Oshi Health and a few others! 
+Currently working on Nomi Health, an AI native primary care service. 
 
-Here are some ideas to get you started:
+## What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-native platforms in regulated industries
+- 0→1 products where the problem is real but the path isn't 
+  obvious yet
+- Workflow automation using AI
+
+## Currently Exploring
+
+- 🩺 **Nomi Health** — an AI-native primary care platform that 
+  finds problems before patients feel them
+- 🤖 Agentic AI architectures and where they actually earn 
+  their complexity
+- 🧬 The overlap between longevity, peptides, and primary care
+
+## My Stack
+
+**Product**: Linear, Notion, Figma, Mixpanel, Amplitude  
+**AI**: Claude Code, Codex, Supabase, Next.js, Hugging Face
+
+## Connect
+
+- LinkedIn → [saronikraz](https://www.linkedin.com/in/saronikraz/)
+- Building → Nomi Health (more soon)
+
+If you're working on something hard in health, AI, fintech, 
+or energy — I'd love to hear about it.
