@@ -3,7 +3,7 @@
 Product manager and founder. I build in healthcare, AI, 
 fintech, and energy. 15 years in tech and engineering, 12 of them in product @ Carbon Health, 
 Collectly, Oshi Health and a few others! 
-Currently working on Nomi Health, an AI native primary care service. 
+Currently head of product at Healerz, and founder of Knovi. 
 
 ## What I Build
 
@@ -14,8 +14,7 @@ Currently working on Nomi Health, an AI native primary care service.
 
 ## Currently Exploring
 
-- 🩺 **Nomi Health** — an AI-native primary care platform that 
-  finds problems before patients feel them
+- 🩺 **Knovi** — an AI-native health and wellness product 
 - 🤖 Agentic AI architectures and where they actually earn 
   their complexity
 - 🧬 The overlap between longevity, peptides, and primary care
